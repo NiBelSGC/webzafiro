@@ -17,6 +17,8 @@ class Router
     // -------------------------------------------------------------------------
     public $rutasGET = [];   // Almacena rutas accesibles por método GET
     public $rutasPOST = [];  // Almacena rutas accesibles por método POST
+    public $urlActual = '';  // Almacena la URL actual solicitada para resaltar menu activo
+
 
     // -------------------------------------------------------------------------
     // Registro de rutas
@@ -53,11 +55,14 @@ class Router
         $auth = $_SESSION['login'] ?? null;
 
         // Rutas públicas (no requieren login)
-        $rutas_publicas = ['/', '/inicio', '/docs', '/login', '/olvide', '/reestablecer'];
+        $rutas_publicas = ['/', '/inicio', '/sitemap.xml'];
 
         // Obtiene la URL y el método desde el objeto Request
         $urlActual = $request->url();
         $metodo = $request->method();
+
+        // Almacena la URL actual para que las vistas/layouts puedan acceder a ella
+        $this->urlActual = $urlActual;
 
         // Busca la función registrada según el método
         if ($metodo === 'GET') {

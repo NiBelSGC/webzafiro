@@ -120,6 +120,19 @@ class Master
     }
 
     /**
+     * getUltimoId()
+     * ------------------------------------------------
+     * Devuelve el último ID insertado en la base de datos.
+     * Útil para recuperar el ID de un registro recién creado (Auto Increment).
+     *
+     * @return string|int El ID del último registro insertado.
+     */
+    public static function getUltimoId()
+    {
+        return self::$db->lastInsertId();
+    }
+
+    /**
      * ⚙️ getErrores()
      * ------------------------------------------------
      * Devuelve el arreglo de errores generado durante la validación

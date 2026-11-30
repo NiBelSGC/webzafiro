@@ -71,4 +71,4 @@ exports.css = css;
 exports.js = javascript;
 exports.versionWebp = versionWebp;
 exports.versionAvif = versionAvif;
-exports.dev = parallel(versionWebp, javascript, dev);
+exports.dev = parallel(css, versionWebp, javascript, dev);

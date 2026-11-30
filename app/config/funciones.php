@@ -50,3 +50,15 @@ function random_string(int $length = 12): string
     return $str;
 }
 
+/**
+ * ultimoId()
+ * Recupera el ID del último registro insertado en la base de datos.
+ *
+ * @return int|string ID generado.
+ */
+function ultimoId()
+{
+    return \Model\Master::getUltimoId();
+}
+
+

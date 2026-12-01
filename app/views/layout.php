@@ -20,7 +20,6 @@ $titulo = $seo['titulo'] ?? 'Zafiro';
 $descripcion = $seo['descripcion'] ?? '';
 $canonical = $seo['canonical'] ?? '';
 $robots = $seo['robots'] ?? 'noindex, follow';
-
 ?>
 
 <!DOCTYPE html>
@@ -46,11 +45,52 @@ $robots = $seo['robots'] ?? 'noindex, follow';
     <meta property="og:title" content="<?= htmlspecialchars($titulo, ENT_QUOTES, 'UTF-8') ?>">
     <meta property="og:description" content="<?= htmlspecialchars($descripcion, ENT_QUOTES, 'UTF-8') ?>">
     <meta property="og:url" content="<?= htmlspecialchars($canonical, ENT_QUOTES, 'UTF-8') ?>">
+    <meta property="og:image" content="https://zafiro.fit/build/img/og-zafiro.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://zafiro.fit/build/img/og-zafiro.png">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?= htmlspecialchars($titulo, ENT_QUOTES, 'UTF-8') ?>">
     <meta name="twitter:description" content="<?= htmlspecialchars($descripcion, ENT_QUOTES, 'UTF-8') ?>">
+
+
+
+    <?php if ($canonical === 'https://zafiro.fit/'): ?>
+        <script type="application/ld+json">
+            <?php
+            $schema = [
+                '@context' => 'https://schema.org',
+                '@type' => 'SoftwareApplication',
+                'name' => 'Zafiro',
+                'applicationCategory' => 'BusinessApplication',
+                'operatingSystem' => 'Web',
+                'url' => 'https://zafiro.fit/',
+                'description' => $descripcion,
+                'inLanguage' => 'es-PE',
+                'featureList' => [
+                    'Gestión de socios y miembros',
+                    'Administración de planes y membresías',
+                    'Control de asistencias',
+                    'Registro de pagos',
+                    'Gestión de centros de entrenamiento'
+                ]
+            ];
+
+            echo json_encode(
+                $schema,
+                JSON_UNESCAPED_UNICODE |
+                    JSON_UNESCAPED_SLASHES |
+                    JSON_HEX_TAG |
+                    JSON_HEX_APOS |
+                    JSON_HEX_QUOT |
+                    JSON_HEX_AMP
+            );
+            ?>
+        </script>
+    <?php endif; ?>
+
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="build/img/logo.png">
@@ -63,6 +103,34 @@ $robots = $seo['robots'] ?? 'noindex, follow';
 
     <!-- PayPal -->
     <script src="https://www.paypal.com/sdk/js?client-id=BAA6pKkaJpuJNOXlIa7I2gV1QE38XbTib5eEckdZ7tCAqJ5Jr5ev-lG8XmZTQ2uBG3vrVXc8FLIio89yBc&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRJMPE3MH4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-CRJMPE3MH4');
+    </script>
+
+    <script type="text/javascript">
+        (function(c, l, a, r, i, t, y) {
+            c[a] = c[a] || function() {
+                (c[a].q = c[a].q || []).push(arguments)
+            };
+            t = l.createElement(r);
+            t.async = 1;
+            t.src = "https://www.clarity.ms/tag/" + i;
+            y = l.getElementsByTagName(r)[0];
+            y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "zm1xtqxgb2");
+    </script>
+
 </head>
 
 

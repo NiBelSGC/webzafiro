@@ -22,7 +22,7 @@
         <div class="hero__content">
             <span class="hero__badge">Gestión de Centros de Entrenamiento</span>
             <h1 class="hero__title">
-                Tu centro de entrenamiento operando con <span class="hero__title-accent">precisión</span>
+                El software que optimiza la gestión de tu centro de entrenamiento con <span class="hero__title-accent">precisión</span>
             </h1>
             <p class="hero__subtitle">
                 Administra socios, planes, asistencias y pagos desde una sola plataforma moderna, rápida y pensada para tu negocio.
@@ -73,8 +73,10 @@
         <div class="trial__grid">
             <div class="trial__content reveal">
                 <span class="section__eyebrow">Prueba gratuita</span>
-                <h2 class="trial__title">Empieza en minutos, sin complicaciones</h2>
-                <p class="trial__text">Abre tu cuenta con un formulario corto y simple. En segundos tendrás acceso al sistema con todas las funcionalidades del plan mayor, por 15 días, para que lo explores a fondo. Sin compromisos, sin tarjeta de crédito y sin configuraciones complicadas: solo crea tu cuenta y empieza a gestionar tu gimnasio hoy mismo.</p>
+                <h2 class="trial__title">
+                    Prueba gratis este software de gestión para gimnasios, boxes, centros deportivos y centros de alto rendimiento. Crea tu cuenta en menos de 2 minutos y comienza a gestionar tu negocio
+                </h2>
+                <p class="trial__text">Registra tu gimnasio, box o centro deportivo en pocos minutos y comienza a utilizar Zafiro. Durante 15 días tendrás acceso gratuito a todas las funcionalidades del plan más completo: gestión de socios, membresías, asistencias, entrenadores, reservas y reportes. Sin compromisos ni tarjeta de crédito.</p>
 
                 <ul class="trial__steps">
                     <li>
@@ -137,8 +139,8 @@
     <div class="container">
         <div class="section__header reveal">
             <span class="section__eyebrow">Funcionalidades</span>
-            <h2 class="section__title">Todo lo que tu gimnasio necesita</h2>
-            <p class="section__desc">Herramientas pensadas para simplificar tu día a día y potenciar el crecimiento de tu negocio.</p>
+            <h2 class="section__title">Todas las herramientas para gestionar tu gimnasio o centro de entrenamiento</h2>
+            <p class="section__desc">Gestiona socios, membresías, entrenamientos, asistencias, reservas y pagos desde una sola plataforma. Optimiza la administración de tu gimnasio, box o centro deportivo y dedica más tiempo a hacer crecer tu negocio.</p>
         </div>
 
         <div class="features__banner reveal">
@@ -157,7 +159,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Gestión de socios</h3>
-                <p class="features__card-text">Registro completo, seguimiento de entrenamiento y estado financiero (EECC) de cada miembro.</p>
+                <p class="features__card-text">Registra socios, consulta su historial de entrenamiento y visualiza su estado de cuenta con el detalle de sus pagos y deudas.</p>
             </article>
 
             <article class="features__card reveal">
@@ -171,7 +173,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Control de asistencia</h3>
-                <p class="features__card-text">Check-in ágil, historial y alertas de inactividad para mantener a tus socios motivados.</p>
+                <p class="features__card-text">Registra asistencias mediante código QR o de forma manual y consulta el historial completo de asistencia de tus socios.</p>
             </article>
 
             <article class="features__card reveal">
@@ -183,7 +185,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Gestión de entrenadores</h3>
-                <p class="features__card-text">Administra tu equipo, asigna roles y controla la carga de trabajo de cada entrenador.</p>
+                <p class="features__card-text">Registra entrenadores, consulta las clases que imparten y revisa los programas de entrenamiento que crean y asignan a sus socios.</p>
             </article>
 
             <article class="features__card reveal">
@@ -197,7 +199,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Entrenamientos y WODs</h3>
-                <p class="features__card-text">Crea rutinas, ejercicios y WODs. Asigna programas personalizados a cada socio.</p>
+                <p class="features__card-text">Diseña programas de entrenamiento, organiza ejercicios y crea WODs para planificar las sesiones de tus socios.</p>
             </article>
 
             <article class="features__card reveal">
@@ -211,7 +213,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Reservas</h3>
-                <p class="features__card-text">Reserva de clases, cupos y horarios. Evita sobreocupación y organiza tu agenda.</p>
+                <p class="features__card-text">Gestiona las reservas de clases, organiza horarios y administra los cupos disponibles para cada sesión.</p>
             </article>
 
             <article class="features__card reveal">
@@ -222,7 +224,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Planes y membresías</h3>
-                <p class="features__card-text">Crea planes flexibles con vigencias, descuentos y beneficios. Renovaciones en un clic.</p>
+                <p class="features__card-text">Crea planes y membresías con distintas vigencias, precios y beneficios. Asigna membresías y gestiona sus cambios para cada socio.</p>
             </article>
 
             <article class="features__card reveal">
@@ -233,7 +235,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Control de pagos</h3>
-                <p class="features__card-text">Cobra membresías, gestiona acuerdos de pago y lleva el control financiero en tiempo real.</p>
+                <p class="features__card-text">Registra los pagos de membresías, consulta su estado (pendiente, vencido o pagado) y gestiona acuerdos de pago para socios con cuotas vencidas.</p>
             </article>
 
             <article class="features__card reveal">
@@ -243,8 +245,8 @@
                         <path d="M7 14l4-4 3 3 5-6" />
                     </svg>
                 </div>
-                <h3 class="features__card-title">Cartera y reportes</h3>
-                <p class="features__card-text">Gestión de cartera con métricas, morosidad y reportes exportables.</p>
+                <h3 class="features__card-title">Cartera e indicadores</h3>
+                <p class="features__card-text">Analiza tus cobranzas, ingresos proyectados y niveles de morosidad. Consulta indicadores, identifica deudores y realiza seguimiento a los acuerdos de pago.</p>
             </article>
 
             <article class="features__card reveal">
@@ -256,7 +258,7 @@
                     </svg>
                 </div>
                 <h3 class="features__card-title">Reportes con IA</h3>
-                <p class="features__card-text">Análisis inteligente de tu negocio para tomar mejores decisiones.</p>
+                <p class="features__card-text">Haz preguntas sobre tu negocio en lenguaje natural y deja que la IA consulte tus datos, genere análisis e identifique información clave para entender tu operación y tomar mejores decisiones.</p>
             </article>
         </div>
     </div>
@@ -271,15 +273,15 @@
     <div class="container">
         <div class="section__header reveal">
             <span class="section__eyebrow">Planes</span>
-            <h2 class="section__title">Elige el plan ideal para tu gimnasio</h2>
-            <p class="section__desc">Sin costos ocultos. Cancela cuando quieras. Soporte incluido en todos los planes.</p>
+            <h2 class="section__title">Encuentra el plan ideal para tu gimnasio, box o centro deportivo</h2>
+            <p class="section__desc">Elige las funcionalidades y la capacidad que mejor se adapten al tamaño y las necesidades de tu gimnasio, box o centro de entrenamiento.</p>
         </div>
 
         <div class="plans__grid">
             <div class="plans__card reveal">
                 <img src="build/img/pulse.png" alt="Zafiro Pulse" class="plans__card-img">
                 <h3 class="plans__name">Zafiro Pulse</h3>
-                <p class="plans__desc">Para centros de entrenamiento pequeños que inician su digitalización.</p>
+                <p class="plans__desc">Para gimnasios, boxes y centros de entrenamiento que buscan organizar su gestión y dar el primer paso hacia una administración digital.</p>
                 <div class="plans__prices">
                     <div class="plans__price-row">
                         <div class="plans__price-values">
@@ -329,7 +331,7 @@
                 <span class="plans__badge">Más popular</span>
                 <img src="build/img/momentum.png" alt="Zafiro Momentum" class="plans__card-img">
                 <h3 class="plans__name">Zafiro Momentum</h3>
-                <p class="plans__desc">La opción más completa para centro de entrenamientos en crecimiento.</p>
+                <p class="plans__desc">Ideal para negocios en crecimiento que necesitan más capacidad, herramientas y control para optimizar su gestión.</p>
                 <div class="plans__prices">
                     <div class="plans__price-row">
                         <div class="plans__price-values">
@@ -381,7 +383,7 @@
             <div class="plans__card reveal">
                 <img src="build/img/zenith.png" alt="Zafiro Zenith" class="plans__card-img">
                 <h3 class="plans__name">Zafiro Zenith</h3>
-                <p class="plans__desc">Para cadenas y redes de centro de entrenamientos con necesidades avanzadas.</p>
+                <p class="plans__desc">Para organizaciones que necesitan gestionar operaciones de mayor escala con capacidad ilimitada y herramientas avanzadas.</p>
                 <div class="plans__prices">
                     <div class="plans__price-row">
                         <div class="plans__price-values">
@@ -435,8 +437,8 @@
                 <img src="build/img/img4.png" alt="" class="contact__info-bg" aria-hidden="true">
                 <div class="contact__info-bg-overlay"></div>
                 <span class="section__eyebrow">Contacto</span>
-                <h2 class="contact__title">Hablemos de tu gimnasio</h2>
-                <p class="contact__text">¿Tienes dudas o quieres una demo personalizada? Nuestro equipo te responderá en menos de 24 horas.</p>
+                <h2 class="contact__title">Hablemos sobre cómo mejorar la gestión de tu negocio</h2>
+                <p class="contact__text">¿Tienes dudas sobre Zafiro o necesitas más información? Escríbenos y nuestro equipo te responderá en menos de 24 horas.</p>
 
                 <div class="contact__items">
                     <div class="contact__item">
@@ -526,7 +528,7 @@
                             <path d="M20 6L9 17l-5-5" />
                         </svg>
                     </div>
-                    <h3 class="contact__modal-title">¡Mensaje enviado!</h3>
+                    <p class="contact__modal-title">¡Mensaje enviado!</p>
                     <p class="contact__modal-text">En breve nuestro equipo se pondrá en contacto contigo. Gracias por escribirnos.</p>
                     <button type="button" class="btn btn--primary contact__modal-close" id="contactModalClose">Cerrar</button>
                 </div>

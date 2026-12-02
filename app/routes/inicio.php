@@ -20,5 +20,7 @@
 $router->get('/', [InicioController::class, 'inicio']);
 $router->get('/inicio', [InicioController::class, 'inicio']);
 $router->post('/inicio', [InicioController::class, 'inicio']);
+$router->get('/sitemap', [InicioController::class, 'sitemap']);
+
 
 

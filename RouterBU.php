@@ -113,4 +113,17 @@ class Router
 
         include __DIR__ . "/app/views/layout.php";
     }
+
+    public function renderXML($view, $datos = [])
+    {
+        foreach ($datos as $key => $value) {
+            $$key = $value;
+        }
+
+        ob_start();
+
+        include __DIR__ . "/app/views/$view.php";
+
+        $contenido = ob_get_clean();
+    }
 }

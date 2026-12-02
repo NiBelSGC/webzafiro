@@ -189,4 +189,11 @@ class InicioController
             ]
         ]);
     }
+
+    public static function sitemap(Router $router)
+    {
+
+        $router->renderXML('sitemap', []);
+    }
 }
+

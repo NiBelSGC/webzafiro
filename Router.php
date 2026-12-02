@@ -55,7 +55,7 @@ class Router
         $auth = $_SESSION['login'] ?? null;
 
         // Rutas públicas (no requieren login)
-        $rutas_publicas = ['/', '/inicio', '/sitemap.xml'];
+        $rutas_publicas = ['/', '/inicio', '/sitemap.xml', '/sitemap'];
 
         // Obtiene la URL y el método desde el objeto Request
         $urlActual = $request->url();
@@ -118,5 +118,27 @@ class Router
         $contenido = ob_get_clean(); // Captura el contenido renderizado
 
         include __DIR__ . "/app/views/layout.php"; // Inserta en layout base
+    }
+
+    public function renderXML($view, $datos = [])
+    {
+        foreach ($datos as $key => $value) {
+            $$key = $value;
+        }
+
+        $archivo = __DIR__ . "/app/views/{$view}.xml";
+
+        if (!is_file($archivo)) {
+            http_response_code(404);
+            exit('Archivo XML no encontrado');
+        }
+
+        header('Content-Type: application/xml; charset=UTF-8');
+
+        ob_start();
+        require $archivo;
+        $contenido = ob_get_clean();
+
+        echo $contenido;
     }
 }

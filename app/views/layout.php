@@ -201,7 +201,20 @@ $robots = $seo['robots'] ?? 'noindex, follow';
             </div>
         </div>
         <div class="footer__bottom">
-            <p>© 2026 Zafiro. Todos los derechos reservados.</p>
+            <div class="flex">
+                <p>© 2026 Zafiro. Todos los derechos reservados.</p>
+                <a href="https://saas.lat/directorio/zafiro-fitness/" title="Listado en saas.lat, el directorio de SaaS hecho en Latinoamérica" style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;background:#f5f2eb;border:1.5px solid #0f0e0b;border-radius:6px;text-decoration:none;color:#0f0e0b;line-height:1;"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" style="display:block;flex-shrink:0;">
+                        <rect width="32" height="32" rx="6" fill="#0f0e0b" /><text x="6" y="23" font-family="Georgia,'Times New Roman',serif" font-size="23" font-style="italic" fill="#f5f2eb">s</text>
+                        <circle cx="21.5" cy="21.5" r="2.4" fill="#d4420a" />
+                    </svg><span style="font-family:'Space Grotesk',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#3a3830;">Listado en</span><span style="font-family:'Fraunces',Georgia,'Times New Roman',serif;font-size:16px;font-weight:900;letter-spacing:-0.02em;color:#0f0e0b;">saas.lat</span></a>
+                <a href="https://softwarecomoservicio.com">
+                    <img
+                        src="https://softwarecomoservicio.com/badge/badge-dark.svg"
+                        alt="Featured on Software Como Servicio"
+                        width="178"
+                        height="40" />
+                </a>
+            </div>
             <div class="footer__bottom-links">
                 <a href="https://app.zafiro.fit/privacidad" target="_blank">Privacidad</a>
                 <a href="https://app.zafiro.fit/datospersonales">Tratamientos de datos personales</a>

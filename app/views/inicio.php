@@ -66,6 +66,24 @@
     </div>
 </section>
 
+<!-- Video / Demo -->
+<section class="video" id="video">
+    <div class="container">
+        <div class="section__header reveal">
+            <span class="section__eyebrow">Video demo</span>
+            <h2 class="section__title">Así transforma Zafiro tu centro de entrenamiento</h2>
+            <p class="section__desc">
+                Un gimnasio caótico, sin control de asistencias ni pagos, se convierte en un negocio organizado y rentable usando Zafiro. Mira cómo automatizamos socios, membresías, asistencias, entrenadores y reservas en una sola plataforma.
+            </p>
+        </div>
+
+        <div class="video__wrap reveal">
+            <div class="video__container">
+                <iframe class="video__iframe" src="https://www.youtube.com/embed/mR_51oBW2n0" title="Zafiro - Demo de gestión de gimnasios" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</section>
 
 <!-- Prueba gratuita -->
 <section class="trial" id="prueba">
@@ -76,6 +94,7 @@
                 <h2 class="trial__title">
                     Prueba gratis este software de gestión para gimnasios, boxes, centros deportivos y centros de alto rendimiento. Crea tu cuenta en menos de 2 minutos y comienza a gestionar tu negocio
                 </h2>
+                <a href="https://app.zafiro.fit/formalta?id_plan=1" class="btn btn--primary btn--large margin-bottom">Crear cuenta gratis</a>
                 <p class="trial__text">Registra tu gimnasio, box o centro deportivo en pocos minutos y comienza a utilizar Zafiro. Durante 15 días tendrás acceso gratuito a todas las funcionalidades del plan más completo: gestión de socios, membresías, asistencias, entrenadores, reservas y reportes. Sin compromisos ni tarjeta de crédito.</p>
 
                 <ul class="trial__steps">
@@ -107,7 +126,9 @@
 
             <div class="trial__aside reveal">
                 <div class="trial__card">
-                    <div class="trial__badge">15 días gratis</div>
+                    <div class="trial__card-top">
+                        <div class="trial__badge">15 días gratis</div>
+                    </div>
                     <h3 class="trial__card-title">Todo el poder de Zafiro</h3>
                     <p class="trial__card-text">Durante la prueba tendrás acceso completo al plan mayor, sin restricciones, para que evalúes la plataforma con tu propio gimnasio.</p>
                     <ul class="trial__card-list">

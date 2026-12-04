@@ -105,7 +105,7 @@ $robots = $seo['robots'] ?? 'noindex, follow';
     <script src="https://www.paypal.com/sdk/js?client-id=BAA6pKkaJpuJNOXlIa7I2gV1QE38XbTib5eEckdZ7tCAqJ5Jr5ev-lG8XmZTQ2uBG3vrVXc8FLIio89yBc&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
 
 
-    <!-- Google tag (gtag.js) -->
+    <!-- Google Analytics tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CRJMPE3MH4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -118,6 +118,7 @@ $robots = $seo['robots'] ?? 'noindex, follow';
         gtag('config', 'G-CRJMPE3MH4');
     </script>
 
+    <!-- Clarity code -->
     <script type="text/javascript">
         (function(c, l, a, r, i, t, y) {
             c[a] = c[a] || function() {
@@ -130,6 +131,33 @@ $robots = $seo['robots'] ?? 'noindex, follow';
             y.parentNode.insertBefore(t, y);
         })(window, document, "clarity", "script", "zm1xtqxgb2");
     </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+        ! function(f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function() {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '432781119689745');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=432781119689745&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
 
 </head>
 
@@ -192,9 +220,8 @@ $robots = $seo['robots'] ?? 'noindex, follow';
                     </ul>
                 </div>
                 <div>
-                    <h4 class="footer__title">Soporte</h4>
+                    <h4 class="footer__title">Aplicación</h4>
                     <ul class="footer__list">
-                        <li><a href="https://app.zafiro.fit/ayuda" target="_blank">Centro de ayuda</a></li>
                         <li><a href="https://app.zafiro.fit" target="_blank" rel="noopener">Acceder</a></li>
                     </ul>
                 </div>
@@ -203,6 +230,7 @@ $robots = $seo['robots'] ?? 'noindex, follow';
         <div class="footer__bottom">
             <div class="flex">
                 <p>© 2026 Zafiro. Todos los derechos reservados.</p>
+                <a target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:8px;text-decoration:none;font-family:system-ui,sans-serif;font-size:13px;font-weight:600;white-space:nowrap;background:#ffffff;color:#1f140e;border:1px solid #e8e0d4;" href="https://cazaproducto.com/productos/zafiro-fitness"><img alt="CazaProducto" width="20" height="20" style="width:20px;height:20px;" src="https://cazaproducto.com/images/jaguar.svg" /><span style="color:#8a6a50">Lanzado en</span><span>CazaProducto</span></a>
                 <a href="https://saas.lat/directorio/zafiro-fitness/" title="Listado en saas.lat, el directorio de SaaS hecho en Latinoamérica" style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;background:#f5f2eb;border:1.5px solid #0f0e0b;border-radius:6px;text-decoration:none;color:#0f0e0b;line-height:1;"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" style="display:block;flex-shrink:0;">
                         <rect width="32" height="32" rx="6" fill="#0f0e0b" /><text x="6" y="23" font-family="Georgia,'Times New Roman',serif" font-size="23" font-style="italic" fill="#f5f2eb">s</text>
                         <circle cx="21.5" cy="21.5" r="2.4" fill="#d4420a" />

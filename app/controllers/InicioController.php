@@ -89,7 +89,7 @@ class InicioController
                 $mail->Port = $_ENV['EMAIL_PORT'];
 
                 $mail->setFrom($_ENV['EMAIL_USER'], 'Zafiro Web');
-                $mail->addAddress('wmuroa@gmail.com', 'Weimar Muro');
+                $mail->addAddress('hola@zafiro.fit', 'Weimar Muro');
                 $mail->addReplyTo($email, $nombre);
 
                 $nombreEsc = htmlspecialchars($nombre, ENT_QUOTES, 'UTF-8');
@@ -152,7 +152,7 @@ class InicioController
                 $mail->Port = $_ENV['EMAIL_PORT'];
 
                 $mail->setFrom($_ENV['EMAIL_USER'], 'Zafiro Web');
-                $mail->addAddress('wmuroa@gmail.com', 'Weimar Muro');
+                $mail->addAddress('hola@zafiro.fit', 'Weimar Muro');
                 $mail->addReplyTo($email, $nombre);
 
                 $nombreEsc = htmlspecialchars($nombre, ENT_QUOTES, 'UTF-8');
